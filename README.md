@@ -44,10 +44,12 @@ Windows 可直接雙擊 `install.bat`。預設裝到 `D:\Tools\chuandazhilan-ski
 .
 ├── install.py, install.bat       安裝器
 ├── INSTALL.md                    安裝與卸載說明
+├── LICENSE                       MIT
+├── docs/TECHNICAL.md             技術文檔：架構、閾值、構建與發布流程
 └── chuandazhilan-skill/
     ├── SKILL.md                  主檔：路由、底線、主幹、門禁
     ├── agents/                   顯示名與面板配置
-    ├── references/               6 份細則（淨化管道、審計信號、權重、模板、進化、跨 Agent 接入）
+    ├── references/               6 份細則
     ├── scripts/verify_ledger.py  台帳裁決器
     └── assets/                   台帳範本
 ```
@@ -61,8 +63,8 @@ python chuandazhilan-skill/scripts/verify_ledger.py chuandazhilan-skill/assets/e
 
 第二條應輸出「待驗證」與門禁原因，代表公式與門禁邏輯正常。
 
-## 說明
+## 版本與授權
 
-- 本倉庫為原始碼版，不含 `MANIFEST.sha256`，安裝器會提示「原始碼模式」並跳過雜湊校驗；需要逐檔校驗的分發包另行提供。
-- 版本 3.0.0。後續升級依 `references/evolution-protocol.md` 的 E0—E7 流程，版本號寫入台帳 `skill_version`。
-- 內容可自由用於個人選購輔助；轉載或再分發請保留本倉庫連結。
+- 版本 3.0.1（3.0.0 為首次封裝；3.0.1 補 LICENSE 與技術文檔，無行為變更）。後續升級依 `references/evolution-protocol.md` 的 E0—E7 流程，版本號寫入台帳 `skill_version`。
+- 本倉庫為原始碼版，不含 `MANIFEST.sha256`，安裝器會提示「原始碼模式」並跳過雜湊校驗；需要逐檔校驗的發行包另行提供。
+- 授權：MIT，見 [LICENSE](LICENSE)。轉載請保留本倉庫連結。
