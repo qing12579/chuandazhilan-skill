@@ -1,0 +1,109 @@
+{
+  "skill_version": "3.0.0",
+  "mode": "analyze",
+  "rollback_point": "3.0.0",
+  "capabilities": {
+    "vision": true,
+    "video": false,
+    "web": true,
+    "script": true,
+    "persist": false
+  },
+  "product": {
+    "name": "範例：羊毛混紡針織開衫",
+    "category": "上衣",
+    "price": 0,
+    "size_chart": true
+  },
+  "person": {
+    "height_cm": 0,
+    "weight_kg": 0,
+    "shape": "",
+    "skin_tone": "",
+    "intents": []
+  },
+  "evidence": [
+    {
+      "id": "E01",
+      "type": "size_chart",
+      "source": "detail_page",
+      "source_key": "seller",
+      "base_weight": 0.6,
+      "authenticity": 0.6,
+      "independence": 0.5,
+      "audited": true,
+      "flags": [],
+      "treatment": "adopt",
+      "exclude": false,
+      "note": "店鋪尺碼表，僅作尺碼範圍依據"
+    },
+    {
+      "id": "E02",
+      "type": "buyer_photo",
+      "source": "comment",
+      "source_key": "acct_A",
+      "base_weight": 0.9,
+      "authenticity": 0.8,
+      "independence": 1.0,
+      "audited": true,
+      "flags": [],
+      "treatment": "adopt_high",
+      "exclude": false,
+      "note": "自然光三角度，含身高體重與袖子偏長描述"
+    },
+    {
+      "id": "E03",
+      "type": "review_text",
+      "source": "comment",
+      "source_key": "acct_B",
+      "base_weight": 0.9,
+      "authenticity": 0.2,
+      "independence": 0.3,
+      "audited": true,
+      "flags": ["shill", "template"],
+      "treatment": "exclude",
+      "exclude": true,
+      "note": "與 E04 同背景同姿勢，文案 38 字無細節，疑似刷單"
+    },
+    {
+      "id": "E04",
+      "type": "review_text",
+      "source": "comment",
+      "source_key": "acct_C",
+      "base_weight": 0.9,
+      "authenticity": 0.2,
+      "independence": 0.3,
+      "audited": true,
+      "flags": ["shill", "template"],
+      "treatment": "exclude",
+      "exclude": true,
+      "note": "與 E03 同批上傳，疑似刷單"
+    },
+    {
+      "id": "E05",
+      "type": "negative_review",
+      "source": "comment",
+      "source_key": "acct_D",
+      "base_weight": 0.95,
+      "authenticity": 0.7,
+      "independence": 0.5,
+      "audited": true,
+      "flags": [],
+      "treatment": "adopt",
+      "exclude": false,
+      "note": "附圖指出車線歪斜、顏色偏灰"
+    }
+  ],
+  "scores": {
+    "store_truth": 9,
+    "review_truth": 9,
+    "ai_match_truth": 15,
+    "person_match": 14,
+    "image_consistency": 12,
+    "color": 6,
+    "scene_wardrobe": 7
+  },
+  "decision": "verify",
+  "gate": ["獨立來源<2"],
+  "missing": ["缺少自然光背面圖", "缺少成分標實拍"]
+}

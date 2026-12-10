@@ -1,0 +1,7 @@
+interface:
+  display_name: "真實性穿搭指南"
+  short_description: "先審評價真偽，再做穿搭選購決策"
+  default_prompt: "使用 $chuandazhilan-skill 幫我完成……"
+
+policy:
+  allow_implicit_invocation: true
