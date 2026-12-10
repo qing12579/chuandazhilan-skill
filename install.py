@@ -120,7 +120,7 @@ def main(argv=None):
     parser.add_argument("--force", action="store_true", help="目標存在時直接覆蓋，不備份")
     args = parser.parse_args(argv)
 
-    print("真實性穿搭指南 Skill 3.0.0")
+    print("真實性穿搭指南 Skill 3.0.1")
     print(f"來源: {SKILL_SOURCE}")
 
     ok, problems = verify()
