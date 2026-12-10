@@ -1,15 +1,18 @@
-# 真實性穿搭指南 Skill 3.0.0
+# 真實性穿搭指南 Skill 3.0.1
 
 離線可安裝、跨 Agent 通用的穿搭選購技能包。核心主張：**買家秀不等於真實，先審評價真偽，再做上身比對與決策。**
 
 ## 包內容
 
 ```
-chuandazhilan-skill-3.0.0/
+chuandazhilan-skill-3.0.1/
 ├── install.py                       安裝器（Python 3.8+，零第三方依賴）
 ├── install.bat                      Windows 雙擊入口
 ├── MANIFEST.sha256                  逐檔校驗清單
 ├── INSTALL.md                       本說明
+├── README.md                        專案首頁
+├── LICENSE                          MIT
+├── docs/TECHNICAL.md                技術文檔（架構、閾值、構建與發布）
 └── chuandazhilan-skill/
     ├── SKILL.md
     ├── agents/doubao.yaml, openai.yaml
@@ -74,4 +77,4 @@ python chuandazhilan-skill\scripts\verify_ledger.py chuandazhilan-skill\assets\e
 
 ## 版本
 
-3.0.0 —— 首次封裝分發版。後續依 `references/evolution-protocol.md` 走 E0—E7，patch 版本號寫入台帳 `skill_version`。
+3.0.1 —— 在 3.0.0（首次封裝）上補 MIT LICENSE 與 `docs/TECHNICAL.md` 技術文檔，無行為變更。後續依 `references/evolution-protocol.md` 走 E0—E7，patch 版本號寫入台帳 `skill_version`。
